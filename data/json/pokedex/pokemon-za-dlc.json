@@ -1,0 +1,3271 @@
+[
+  {
+    "id": 56,
+    "name": "망키",
+    "types": [
+      "fighting"
+    ],
+    "weaknesses": [
+      "flying",
+      "psychic",
+      "fairy"
+    ],
+    "evolution": {
+      "text": "-",
+      "category": "NONE"
+    },
+    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/56.png",
+    "shinyImage": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/shiny/56.png",
+    "showdownImage": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/showdown/56.gif",
+    "showdownShinyImage": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/showdown/shiny/56.gif"
+  },
+  {
+    "id": 57,
+    "name": "성원숭",
+    "types": [
+      "fighting"
+    ],
+    "weaknesses": [
+      "flying",
+      "psychic",
+      "fairy"
+    ],
+    "evolution": {
+      "text": "망키 Lv.28",
+      "category": "LV"
+    },
+    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/57.png",
+    "shinyImage": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/shiny/57.png",
+    "showdownImage": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/showdown/57.gif",
+    "showdownShinyImage": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/showdown/shiny/57.gif"
+  },
+  {
+    "id": 979,
+    "name": "저승갓숭",
+    "types": [
+      "fighting",
+      "ghost"
+    ],
+    "weaknesses": [
+      "flying",
+      "psychic",
+      "ghost",
+      "fairy"
+    ],
+    "evolution": {
+      "text": "성원숭 특수 조건",
+      "category": "ETC"
+    },
+    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/979.png",
+    "shinyImage": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/shiny/979.png",
+    "showdownImage": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/showdown/979.gif",
+    "showdownShinyImage": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/showdown/shiny/979.gif"
+  },
+  {
+    "id": 52,
+    "name": "나옹",
+    "types": [
+      "normal"
+    ],
+    "weaknesses": [
+      "fighting"
+    ],
+    "evolution": {
+      "text": "-",
+      "category": "NONE"
+    },
+    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/52.png",
+    "forms": [
+      {
+        "name": "알로라 나옹",
+        "formType": "alola",
+        "types": [
+          "dark"
+        ],
+        "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/10107.png",
+        "shinyImage": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/shiny/10107.png",
+        "showdownImage": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/showdown/10107.gif",
+        "showdownShinyImage": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/showdown/shiny/10107.gif"
+      },
+      {
+        "name": "가라르 나옹",
+        "formType": "galar",
+        "types": [
+          "steel"
+        ],
+        "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/10161.png",
+        "shinyImage": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/shiny/10161.png",
+        "showdownImage": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/showdown/10161.gif",
+        "showdownShinyImage": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/showdown/shiny/10161.gif"
+      },
+      {
+        "name": "거다이맥스 나옹",
+        "formType": "gmax",
+        "types": [
+          "normal"
+        ],
+        "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/10200.png",
+        "shinyImage": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/shiny/10200.png",
+        "showdownImage": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/showdown/10200.gif",
+        "showdownShinyImage": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/showdown/shiny/10200.gif"
+      }
+    ],
+    "shinyImage": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/shiny/52.png",
+    "showdownImage": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/showdown/52.gif",
+    "showdownShinyImage": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/showdown/shiny/52.gif"
+  },
+  {
+    "id": 53,
+    "name": "페르시온",
+    "types": [
+      "normal"
+    ],
+    "weaknesses": [
+      "fighting"
+    ],
+    "evolution": {
+      "text": "나옹 Lv.28",
+      "category": "LV"
+    },
+    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/53.png",
+    "forms": [
+      {
+        "name": "알로라 페르시온",
+        "formType": "alola",
+        "types": [
+          "dark"
+        ],
+        "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/10108.png",
+        "shinyImage": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/shiny/10108.png",
+        "showdownImage": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/showdown/10108.gif",
+        "showdownShinyImage": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/showdown/shiny/10108.gif"
+      }
+    ],
+    "shinyImage": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/shiny/53.png",
+    "showdownImage": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/showdown/53.gif",
+    "showdownShinyImage": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/showdown/shiny/53.gif"
+  },
+  {
+    "id": 863,
+    "name": "나이킹",
+    "types": [
+      "steel"
+    ],
+    "weaknesses": [
+      "fire",
+      "fighting",
+      "ground"
+    ],
+    "evolution": {
+      "text": "나옹 Lv.28",
+      "category": "LV"
+    },
+    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/863.png",
+    "shinyImage": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/shiny/863.png",
+    "showdownImage": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/showdown/863.gif",
+    "showdownShinyImage": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/showdown/shiny/863.gif"
+  },
+  {
+    "id": 83,
+    "name": "파오리",
+    "types": [
+      "normal",
+      "flying"
+    ],
+    "weaknesses": [
+      "electric",
+      "ice",
+      "rock"
+    ],
+    "evolution": {
+      "text": "-",
+      "category": "NONE"
+    },
+    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/83.png",
+    "forms": [
+      {
+        "name": "가라르 파오리",
+        "formType": "galar",
+        "types": [
+          "fighting"
+        ],
+        "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/10166.png",
+        "shinyImage": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/shiny/10166.png",
+        "showdownImage": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/showdown/10166.gif",
+        "showdownShinyImage": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/showdown/shiny/10166.gif"
+      }
+    ],
+    "shinyImage": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/shiny/83.png",
+    "showdownImage": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/showdown/83.gif",
+    "showdownShinyImage": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/showdown/shiny/83.gif"
+  },
+  {
+    "id": 865,
+    "name": "창파나이트",
+    "types": [
+      "fighting"
+    ],
+    "weaknesses": [
+      "flying",
+      "psychic",
+      "fairy"
+    ],
+    "evolution": {
+      "text": "파오리 특수 조건",
+      "category": "ETC"
+    },
+    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/865.png",
+    "shinyImage": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/shiny/865.png",
+    "showdownImage": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/showdown/865.gif",
+    "showdownShinyImage": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/showdown/shiny/865.gif"
+  },
+  {
+    "id": 104,
+    "name": "탕구리",
+    "types": [
+      "ground"
+    ],
+    "weaknesses": [
+      "water",
+      "grass",
+      "ice"
+    ],
+    "evolution": {
+      "text": "-",
+      "category": "NONE"
+    },
+    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/104.png",
+    "shinyImage": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/shiny/104.png",
+    "showdownImage": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/showdown/104.gif",
+    "showdownShinyImage": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/showdown/shiny/104.gif"
+  },
+  {
+    "id": 105,
+    "name": "텅구리",
+    "types": [
+      "ground"
+    ],
+    "weaknesses": [
+      "water",
+      "grass",
+      "ice"
+    ],
+    "evolution": {
+      "text": "탕구리 Lv.28",
+      "category": "LV"
+    },
+    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/105.png",
+    "forms": [
+      {
+        "name": "알로라 텅구리",
+        "formType": "alola",
+        "types": [
+          "fire",
+          "ghost"
+        ],
+        "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/10115.png",
+        "shinyImage": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/shiny/10115.png",
+        "showdownImage": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/showdown/10115.gif",
+        "showdownShinyImage": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/showdown/shiny/10115.gif"
+      },
+      {
+        "name": "텅구리 (폼 체인지)",
+        "formType": "totem",
+        "types": [
+          "fire",
+          "ghost"
+        ],
+        "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/10149.png",
+        "shinyImage": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/shiny/10149.png",
+        "showdownImage": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/showdown/10149.gif",
+        "showdownShinyImage": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/showdown/shiny/10149.gif"
+      }
+    ],
+    "shinyImage": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/shiny/105.png",
+    "showdownImage": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/showdown/105.gif",
+    "showdownShinyImage": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/showdown/shiny/105.gif"
+  },
+  {
+    "id": 137,
+    "name": "폴리곤",
+    "types": [
+      "normal"
+    ],
+    "weaknesses": [
+      "fighting"
+    ],
+    "evolution": {
+      "text": "-",
+      "category": "NONE"
+    },
+    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/137.png",
+    "shinyImage": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/shiny/137.png",
+    "showdownImage": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/showdown/137.gif",
+    "showdownShinyImage": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/showdown/shiny/137.gif"
+  },
+  {
+    "id": 233,
+    "name": "폴리곤2",
+    "types": [
+      "normal"
+    ],
+    "weaknesses": [
+      "fighting"
+    ],
+    "evolution": {
+      "text": "폴리곤 업그레이드 지니고 통신교환",
+      "category": "TRADE_WITH_ITEM"
+    },
+    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/233.png",
+    "shinyImage": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/shiny/233.png",
+    "showdownImage": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/showdown/233.gif",
+    "showdownShinyImage": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/showdown/shiny/233.gif"
+  },
+  {
+    "id": 474,
+    "name": "폴리곤Z",
+    "types": [
+      "normal"
+    ],
+    "weaknesses": [
+      "fighting"
+    ],
+    "evolution": {
+      "text": "폴리곤2 괴상한패치 지니고 통신교환",
+      "category": "TRADE_WITH_ITEM"
+    },
+    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/474.png",
+    "shinyImage": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/shiny/474.png",
+    "showdownImage": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/showdown/474.gif",
+    "showdownShinyImage": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/showdown/shiny/474.gif"
+  },
+  {
+    "id": 951,
+    "name": "캡싸이",
+    "types": [
+      "grass"
+    ],
+    "weaknesses": [
+      "fire",
+      "ice",
+      "poison",
+      "flying",
+      "bug"
+    ],
+    "evolution": {
+      "text": "-",
+      "category": "NONE"
+    },
+    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/951.png",
+    "shinyImage": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/shiny/951.png",
+    "showdownImage": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/showdown/951.gif",
+    "showdownShinyImage": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/showdown/shiny/951.gif"
+  },
+  {
+    "id": 952,
+    "name": "스코빌런",
+    "types": [
+      "grass",
+      "fire"
+    ],
+    "weaknesses": [
+      "poison",
+      "flying",
+      "rock"
+    ],
+    "evolution": {
+      "text": "캡싸이 불꽃의돌 사용",
+      "category": "ITEM"
+    },
+    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/952.png",
+    "shinyImage": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/shiny/952.png",
+    "showdownImage": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/showdown/952.gif",
+    "showdownShinyImage": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/showdown/shiny/952.gif"
+  },
+  {
+    "id": 957,
+    "name": "어리짱",
+    "types": [
+      "fairy",
+      "steel"
+    ],
+    "weaknesses": [
+      "fire",
+      "ground"
+    ],
+    "evolution": {
+      "text": "-",
+      "category": "NONE"
+    },
+    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/957.png",
+    "shinyImage": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/shiny/957.png",
+    "showdownImage": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/showdown/957.gif",
+    "showdownShinyImage": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/showdown/shiny/957.gif"
+  },
+  {
+    "id": 958,
+    "name": "벼리짱",
+    "types": [
+      "fairy",
+      "steel"
+    ],
+    "weaknesses": [
+      "fire",
+      "ground"
+    ],
+    "evolution": {
+      "text": "어리짱 Lv.24",
+      "category": "LV"
+    },
+    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/958.png",
+    "shinyImage": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/shiny/958.png",
+    "showdownImage": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/showdown/958.gif",
+    "showdownShinyImage": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/showdown/shiny/958.gif"
+  },
+  {
+    "id": 959,
+    "name": "두드리짱",
+    "types": [
+      "fairy",
+      "steel"
+    ],
+    "weaknesses": [
+      "fire",
+      "ground"
+    ],
+    "evolution": {
+      "text": "벼리짱 Lv.38",
+      "category": "LV"
+    },
+    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/959.png",
+    "shinyImage": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/shiny/959.png",
+    "showdownImage": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/showdown/959.gif",
+    "showdownShinyImage": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/showdown/shiny/959.gif"
+  },
+  {
+    "id": 967,
+    "name": "모토마",
+    "types": [
+      "dragon",
+      "normal"
+    ],
+    "weaknesses": [
+      "ice",
+      "fighting",
+      "dragon",
+      "fairy"
+    ],
+    "evolution": {
+      "text": "-",
+      "category": "NONE"
+    },
+    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/967.png",
+    "shinyImage": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/shiny/967.png",
+    "showdownImage": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/showdown/967.gif",
+    "showdownShinyImage": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/showdown/shiny/967.gif"
+  },
+  {
+    "id": 969,
+    "name": "초롱순",
+    "types": [
+      "rock",
+      "poison"
+    ],
+    "weaknesses": [
+      "water",
+      "ground",
+      "psychic",
+      "steel"
+    ],
+    "evolution": {
+      "text": "-",
+      "category": "NONE"
+    },
+    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/969.png",
+    "shinyImage": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/shiny/969.png",
+    "showdownImage": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/showdown/969.gif",
+    "showdownShinyImage": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/showdown/shiny/969.gif"
+  },
+  {
+    "id": 970,
+    "name": "킬라플로르",
+    "types": [
+      "rock",
+      "poison"
+    ],
+    "weaknesses": [
+      "water",
+      "ground",
+      "psychic",
+      "steel"
+    ],
+    "evolution": {
+      "text": "초롱순 Lv.35",
+      "category": "LV"
+    },
+    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/970.png",
+    "shinyImage": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/shiny/970.png",
+    "showdownImage": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/showdown/970.gif",
+    "showdownShinyImage": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/showdown/shiny/970.gif"
+  },
+  {
+    "id": 479,
+    "name": "로토무",
+    "types": [
+      "electric",
+      "ghost"
+    ],
+    "weaknesses": [
+      "ground",
+      "ghost",
+      "dark"
+    ],
+    "evolution": {
+      "text": "-",
+      "category": "NONE"
+    },
+    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/479.png",
+    "forms": [
+      {
+        "name": "로토무 (폼 체인지)",
+        "formType": "heat",
+        "types": [
+          "electric",
+          "fire"
+        ],
+        "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/10008.png",
+        "shinyImage": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/shiny/10008.png",
+        "showdownImage": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/showdown/10008.gif",
+        "showdownShinyImage": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/showdown/shiny/10008.gif"
+      },
+      {
+        "name": "로토무 (폼 체인지)",
+        "formType": "wash",
+        "types": [
+          "electric",
+          "water"
+        ],
+        "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/10009.png",
+        "shinyImage": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/shiny/10009.png",
+        "showdownImage": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/showdown/10009.gif",
+        "showdownShinyImage": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/showdown/shiny/10009.gif"
+      },
+      {
+        "name": "로토무 (폼 체인지)",
+        "formType": "frost",
+        "types": [
+          "electric",
+          "ice"
+        ],
+        "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/10010.png",
+        "shinyImage": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/shiny/10010.png",
+        "showdownImage": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/showdown/10010.gif",
+        "showdownShinyImage": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/showdown/shiny/10010.gif"
+      },
+      {
+        "name": "로토무 (폼 체인지)",
+        "formType": "fan",
+        "types": [
+          "electric",
+          "flying"
+        ],
+        "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/10011.png",
+        "shinyImage": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/shiny/10011.png",
+        "showdownImage": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/showdown/10011.gif",
+        "showdownShinyImage": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/showdown/shiny/10011.gif"
+      },
+      {
+        "name": "로토무 (폼 체인지)",
+        "formType": "mow",
+        "types": [
+          "electric",
+          "grass"
+        ],
+        "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/10012.png",
+        "shinyImage": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/shiny/10012.png",
+        "showdownImage": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/showdown/10012.gif",
+        "showdownShinyImage": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/showdown/shiny/10012.gif"
+      }
+    ],
+    "shinyImage": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/shiny/479.png",
+    "showdownImage": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/showdown/479.gif",
+    "showdownShinyImage": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/showdown/shiny/479.gif"
+  },
+  {
+    "id": 971,
+    "name": "망망이",
+    "types": [
+      "ghost"
+    ],
+    "weaknesses": [
+      "ghost",
+      "dark"
+    ],
+    "evolution": {
+      "text": "-",
+      "category": "NONE"
+    },
+    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/971.png",
+    "shinyImage": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/shiny/971.png",
+    "showdownImage": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/showdown/971.gif",
+    "showdownShinyImage": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/showdown/shiny/971.gif"
+  },
+  {
+    "id": 972,
+    "name": "묘두기",
+    "types": [
+      "ghost"
+    ],
+    "weaknesses": [
+      "ghost",
+      "dark"
+    ],
+    "evolution": {
+      "text": "망망이 Lv.30",
+      "category": "LV"
+    },
+    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/972.png",
+    "shinyImage": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/shiny/972.png",
+    "showdownImage": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/showdown/972.gif",
+    "showdownShinyImage": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/showdown/shiny/972.gif"
+  },
+  {
+    "id": 769,
+    "name": "모래꿍",
+    "types": [
+      "ghost",
+      "ground"
+    ],
+    "weaknesses": [
+      "water",
+      "grass",
+      "ice",
+      "ghost",
+      "dark"
+    ],
+    "evolution": {
+      "text": "-",
+      "category": "NONE"
+    },
+    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/769.png",
+    "shinyImage": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/shiny/769.png",
+    "showdownImage": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/showdown/769.gif",
+    "showdownShinyImage": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/showdown/shiny/769.gif"
+  },
+  {
+    "id": 770,
+    "name": "모래성이당",
+    "types": [
+      "ghost",
+      "ground"
+    ],
+    "weaknesses": [
+      "water",
+      "grass",
+      "ice",
+      "ghost",
+      "dark"
+    ],
+    "evolution": {
+      "text": "모래꿍 Lv.42",
+      "category": "LV"
+    },
+    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/770.png",
+    "shinyImage": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/shiny/770.png",
+    "showdownImage": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/showdown/770.gif",
+    "showdownShinyImage": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/showdown/shiny/770.gif"
+  },
+  {
+    "id": 352,
+    "name": "켈리몬",
+    "types": [
+      "normal"
+    ],
+    "weaknesses": [
+      "fighting"
+    ],
+    "evolution": {
+      "text": "-",
+      "category": "NONE"
+    },
+    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/352.png",
+    "shinyImage": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/shiny/352.png",
+    "showdownImage": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/showdown/352.gif",
+    "showdownShinyImage": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/showdown/shiny/352.gif"
+  },
+  {
+    "id": 973,
+    "name": "꼬이밍고",
+    "types": [
+      "flying",
+      "fighting"
+    ],
+    "weaknesses": [
+      "electric",
+      "ice",
+      "flying",
+      "psychic",
+      "fairy"
+    ],
+    "evolution": {
+      "text": "-",
+      "category": "NONE"
+    },
+    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/973.png",
+    "shinyImage": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/shiny/973.png",
+    "showdownImage": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/showdown/973.gif",
+    "showdownShinyImage": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/showdown/shiny/973.gif"
+  },
+  {
+    "id": 615,
+    "name": "프리지오",
+    "types": [
+      "ice"
+    ],
+    "weaknesses": [
+      "fire",
+      "fighting",
+      "rock",
+      "steel"
+    ],
+    "evolution": {
+      "text": "-",
+      "category": "NONE"
+    },
+    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/615.png",
+    "shinyImage": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/shiny/615.png",
+    "showdownImage": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/showdown/615.gif",
+    "showdownShinyImage": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/showdown/shiny/615.gif"
+  },
+  {
+    "id": 977,
+    "name": "어써러셔",
+    "types": [
+      "water"
+    ],
+    "weaknesses": [
+      "electric",
+      "grass"
+    ],
+    "evolution": {
+      "text": "-",
+      "category": "NONE"
+    },
+    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/977.png",
+    "shinyImage": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/shiny/977.png",
+    "showdownImage": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/showdown/977.gif",
+    "showdownShinyImage": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/showdown/shiny/977.gif"
+  },
+  {
+    "id": 978,
+    "name": "싸리용",
+    "types": [
+      "dragon",
+      "water"
+    ],
+    "weaknesses": [
+      "dragon",
+      "fairy"
+    ],
+    "evolution": {
+      "text": "-",
+      "category": "NONE"
+    },
+    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/978.png",
+    "forms": [
+      {
+        "name": "싸리용 (폼 체인지)",
+        "formType": "droopy",
+        "types": [
+          "dragon",
+          "water"
+        ],
+        "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/10258.png",
+        "shinyImage": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/shiny/10258.png",
+        "showdownImage": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/showdown/10258.gif",
+        "showdownShinyImage": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/showdown/shiny/10258.gif"
+      },
+      {
+        "name": "싸리용 (폼 체인지)",
+        "formType": "stretchy",
+        "types": [
+          "dragon",
+          "water"
+        ],
+        "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/10259.png",
+        "shinyImage": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/shiny/10259.png",
+        "showdownImage": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/showdown/10259.gif",
+        "showdownShinyImage": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/showdown/shiny/10259.gif"
+      }
+    ],
+    "shinyImage": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/shiny/978.png",
+    "showdownImage": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/showdown/978.gif",
+    "showdownShinyImage": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/showdown/shiny/978.gif"
+  },
+  {
+    "id": 996,
+    "name": "드니차",
+    "types": [
+      "dragon",
+      "ice"
+    ],
+    "weaknesses": [
+      "fighting",
+      "rock",
+      "dragon",
+      "steel",
+      "fairy"
+    ],
+    "evolution": {
+      "text": "-",
+      "category": "NONE"
+    },
+    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/996.png",
+    "shinyImage": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/shiny/996.png",
+    "showdownImage": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/showdown/996.gif",
+    "showdownShinyImage": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/showdown/shiny/996.gif"
+  },
+  {
+    "id": 997,
+    "name": "드니꽁",
+    "types": [
+      "dragon",
+      "ice"
+    ],
+    "weaknesses": [
+      "fighting",
+      "rock",
+      "dragon",
+      "steel",
+      "fairy"
+    ],
+    "evolution": {
+      "text": "드니차 Lv.35",
+      "category": "LV"
+    },
+    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/997.png",
+    "shinyImage": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/shiny/997.png",
+    "showdownImage": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/showdown/997.gif",
+    "showdownShinyImage": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/showdown/shiny/997.gif"
+  },
+  {
+    "id": 998,
+    "name": "드닐레이브",
+    "types": [
+      "dragon",
+      "ice"
+    ],
+    "weaknesses": [
+      "fighting",
+      "rock",
+      "dragon",
+      "steel",
+      "fairy"
+    ],
+    "evolution": {
+      "text": "드니꽁 Lv.54",
+      "category": "LV"
+    },
+    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/998.png",
+    "shinyImage": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/shiny/998.png",
+    "showdownImage": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/showdown/998.gif",
+    "showdownShinyImage": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/showdown/shiny/998.gif"
+  },
+  {
+    "id": 999,
+    "name": "모으령",
+    "types": [
+      "ghost"
+    ],
+    "weaknesses": [
+      "ghost",
+      "dark"
+    ],
+    "evolution": {
+      "text": "-",
+      "category": "NONE"
+    },
+    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/999.png",
+    "forms": [
+      {
+        "name": "모으령 (폼 체인지)",
+        "formType": "roaming",
+        "types": [
+          "ghost"
+        ],
+        "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/10263.png",
+        "shinyImage": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/shiny/10263.png",
+        "showdownImage": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/showdown/10263.gif",
+        "showdownShinyImage": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/showdown/shiny/10263.gif"
+      }
+    ],
+    "shinyImage": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/shiny/999.png",
+    "showdownImage": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/showdown/999.gif",
+    "showdownShinyImage": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/showdown/shiny/999.gif"
+  },
+  {
+    "id": 1000,
+    "name": "타부자고",
+    "types": [
+      "steel",
+      "ghost"
+    ],
+    "weaknesses": [
+      "fire",
+      "ground",
+      "ghost",
+      "dark"
+    ],
+    "evolution": {
+      "text": "모으령 특수 조건",
+      "category": "ETC"
+    },
+    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/1000.png",
+    "shinyImage": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/shiny/1000.png",
+    "showdownImage": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/showdown/1000.gif",
+    "showdownShinyImage": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/showdown/shiny/1000.gif"
+  },
+  {
+    "id": 211,
+    "name": "침바루",
+    "types": [
+      "water",
+      "poison"
+    ],
+    "weaknesses": [
+      "electric",
+      "ground",
+      "psychic"
+    ],
+    "evolution": {
+      "text": "-",
+      "category": "NONE"
+    },
+    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/211.png",
+    "forms": [
+      {
+        "name": "히스이 침바루",
+        "formType": "hisui",
+        "types": [
+          "dark",
+          "poison"
+        ],
+        "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/10234.png",
+        "shinyImage": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/shiny/10234.png",
+        "showdownImage": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/showdown/10234.gif",
+        "showdownShinyImage": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/showdown/shiny/10234.gif"
+      }
+    ],
+    "shinyImage": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/shiny/211.png",
+    "showdownImage": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/showdown/211.gif",
+    "showdownShinyImage": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/showdown/shiny/211.gif"
+  },
+  {
+    "id": 904,
+    "name": "장침바루",
+    "types": [
+      "dark",
+      "poison"
+    ],
+    "weaknesses": [
+      "ground"
+    ],
+    "evolution": {
+      "text": "침바루 특수 조건",
+      "category": "ETC"
+    },
+    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/904.png",
+    "shinyImage": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/shiny/904.png",
+    "showdownImage": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/showdown/904.gif",
+    "showdownShinyImage": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/showdown/shiny/904.gif"
+  },
+  {
+    "id": 252,
+    "name": "나무지기",
+    "types": [
+      "grass"
+    ],
+    "weaknesses": [
+      "fire",
+      "ice",
+      "poison",
+      "flying",
+      "bug"
+    ],
+    "evolution": {
+      "text": "-",
+      "category": "NONE"
+    },
+    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/252.png",
+    "shinyImage": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/shiny/252.png",
+    "showdownImage": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/showdown/252.gif",
+    "showdownShinyImage": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/showdown/shiny/252.gif"
+  },
+  {
+    "id": 253,
+    "name": "나무돌이",
+    "types": [
+      "grass"
+    ],
+    "weaknesses": [
+      "fire",
+      "ice",
+      "poison",
+      "flying",
+      "bug"
+    ],
+    "evolution": {
+      "text": "나무지기 Lv.16",
+      "category": "LV"
+    },
+    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/253.png",
+    "shinyImage": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/shiny/253.png",
+    "showdownImage": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/showdown/253.gif",
+    "showdownShinyImage": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/showdown/shiny/253.gif"
+  },
+  {
+    "id": 254,
+    "name": "나무킹",
+    "types": [
+      "grass"
+    ],
+    "weaknesses": [
+      "fire",
+      "ice",
+      "poison",
+      "flying",
+      "bug"
+    ],
+    "evolution": {
+      "text": "나무돌이 Lv.36",
+      "category": "LV"
+    },
+    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/254.png",
+    "forms": [
+      {
+        "name": "메가나무킹",
+        "formType": "mega",
+        "types": [
+          "grass",
+          "dragon"
+        ],
+        "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/10065.png",
+        "shinyImage": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/shiny/10065.png",
+        "showdownImage": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/showdown/10065.gif",
+        "showdownShinyImage": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/showdown/shiny/10065.gif"
+      }
+    ],
+    "shinyImage": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/shiny/254.png",
+    "showdownImage": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/showdown/254.gif",
+    "showdownShinyImage": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/showdown/shiny/254.gif"
+  },
+  {
+    "id": 255,
+    "name": "아차모",
+    "types": [
+      "fire"
+    ],
+    "weaknesses": [
+      "water",
+      "ground",
+      "rock"
+    ],
+    "evolution": {
+      "text": "-",
+      "category": "NONE"
+    },
+    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/255.png",
+    "shinyImage": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/shiny/255.png",
+    "showdownImage": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/showdown/255.gif",
+    "showdownShinyImage": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/showdown/shiny/255.gif"
+  },
+  {
+    "id": 256,
+    "name": "영치코",
+    "types": [
+      "fire",
+      "fighting"
+    ],
+    "weaknesses": [
+      "water",
+      "ground",
+      "flying",
+      "psychic"
+    ],
+    "evolution": {
+      "text": "아차모 Lv.16",
+      "category": "LV"
+    },
+    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/256.png",
+    "shinyImage": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/shiny/256.png",
+    "showdownImage": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/showdown/256.gif",
+    "showdownShinyImage": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/showdown/shiny/256.gif"
+  },
+  {
+    "id": 257,
+    "name": "번치코",
+    "types": [
+      "fire",
+      "fighting"
+    ],
+    "weaknesses": [
+      "water",
+      "ground",
+      "flying",
+      "psychic"
+    ],
+    "evolution": {
+      "text": "영치코 Lv.36",
+      "category": "LV"
+    },
+    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/257.png",
+    "forms": [
+      {
+        "name": "메가번치코",
+        "formType": "mega",
+        "types": [
+          "fire",
+          "fighting"
+        ],
+        "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/10050.png",
+        "shinyImage": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/shiny/10050.png",
+        "showdownImage": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/showdown/10050.gif",
+        "showdownShinyImage": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/showdown/shiny/10050.gif"
+      }
+    ],
+    "shinyImage": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/shiny/257.png",
+    "showdownImage": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/showdown/257.gif",
+    "showdownShinyImage": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/showdown/shiny/257.gif"
+  },
+  {
+    "id": 258,
+    "name": "물짱이",
+    "types": [
+      "water"
+    ],
+    "weaknesses": [
+      "electric",
+      "grass"
+    ],
+    "evolution": {
+      "text": "-",
+      "category": "NONE"
+    },
+    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/258.png",
+    "shinyImage": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/shiny/258.png",
+    "showdownImage": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/showdown/258.gif",
+    "showdownShinyImage": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/showdown/shiny/258.gif"
+  },
+  {
+    "id": 259,
+    "name": "늪짱이",
+    "types": [
+      "water",
+      "ground"
+    ],
+    "weaknesses": [
+      "grass"
+    ],
+    "evolution": {
+      "text": "물짱이 Lv.16",
+      "category": "LV"
+    },
+    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/259.png",
+    "shinyImage": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/shiny/259.png",
+    "showdownImage": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/showdown/259.gif",
+    "showdownShinyImage": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/showdown/shiny/259.gif"
+  },
+  {
+    "id": 260,
+    "name": "대짱이",
+    "types": [
+      "water",
+      "ground"
+    ],
+    "weaknesses": [
+      "grass"
+    ],
+    "evolution": {
+      "text": "늪짱이 Lv.36",
+      "category": "LV"
+    },
+    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/260.png",
+    "forms": [
+      {
+        "name": "메가대짱이",
+        "formType": "mega",
+        "types": [
+          "water",
+          "ground"
+        ],
+        "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/10064.png",
+        "shinyImage": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/shiny/10064.png",
+        "showdownImage": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/showdown/10064.gif",
+        "showdownShinyImage": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/showdown/shiny/10064.gif"
+      }
+    ],
+    "shinyImage": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/shiny/260.png",
+    "showdownImage": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/showdown/260.gif",
+    "showdownShinyImage": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/showdown/shiny/260.gif"
+  },
+  {
+    "id": 349,
+    "name": "빈티나",
+    "types": [
+      "water"
+    ],
+    "weaknesses": [
+      "electric",
+      "grass"
+    ],
+    "evolution": {
+      "text": "-",
+      "category": "NONE"
+    },
+    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/349.png",
+    "shinyImage": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/shiny/349.png",
+    "showdownImage": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/showdown/349.gif",
+    "showdownShinyImage": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/showdown/shiny/349.gif"
+  },
+  {
+    "id": 350,
+    "name": "밀로틱",
+    "types": [
+      "water"
+    ],
+    "weaknesses": [
+      "electric",
+      "grass"
+    ],
+    "evolution": {
+      "text": "빈티나 특수 조건",
+      "category": "ETC"
+    },
+    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/350.png",
+    "shinyImage": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/shiny/350.png",
+    "showdownImage": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/showdown/350.gif",
+    "showdownShinyImage": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/showdown/shiny/350.gif"
+  },
+  {
+    "id": 433,
+    "name": "랑딸랑",
+    "types": [
+      "psychic"
+    ],
+    "weaknesses": [
+      "bug",
+      "ghost",
+      "dark"
+    ],
+    "evolution": {
+      "text": "-",
+      "category": "NONE"
+    },
+    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/433.png",
+    "shinyImage": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/shiny/433.png",
+    "showdownImage": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/showdown/433.gif",
+    "showdownShinyImage": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/showdown/shiny/433.gif"
+  },
+  {
+    "id": 358,
+    "name": "치렁",
+    "types": [
+      "psychic"
+    ],
+    "weaknesses": [
+      "bug",
+      "ghost",
+      "dark"
+    ],
+    "evolution": {
+      "text": "랑딸랑 친밀도 높음 (밤)",
+      "category": "ETC"
+    },
+    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/358.png",
+    "shinyImage": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/shiny/358.png",
+    "showdownImage": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/showdown/358.gif",
+    "showdownShinyImage": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/showdown/shiny/358.gif"
+  },
+  {
+    "id": 876,
+    "name": "에써르",
+    "types": [
+      "psychic",
+      "normal"
+    ],
+    "weaknesses": [
+      "bug",
+      "dark"
+    ],
+    "evolution": {
+      "text": "-",
+      "category": "NONE"
+    },
+    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/876.png",
+    "forms": [
+      {
+        "name": "에써르 (폼 체인지)",
+        "formType": "female",
+        "types": [
+          "psychic",
+          "normal"
+        ],
+        "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/10186.png",
+        "shinyImage": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/shiny/10186.png",
+        "showdownImage": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/showdown/10186.gif",
+        "showdownShinyImage": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/showdown/shiny/10186.gif"
+      }
+    ],
+    "shinyImage": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/shiny/876.png",
+    "showdownImage": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/showdown/876.gif",
+    "showdownShinyImage": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/showdown/shiny/876.gif"
+  },
+  {
+    "id": 509,
+    "name": "쌔비냥",
+    "types": [
+      "dark"
+    ],
+    "weaknesses": [
+      "fighting",
+      "bug",
+      "fairy"
+    ],
+    "evolution": {
+      "text": "-",
+      "category": "NONE"
+    },
+    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/509.png",
+    "shinyImage": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/shiny/509.png",
+    "showdownImage": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/showdown/509.gif",
+    "showdownShinyImage": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/showdown/shiny/509.gif"
+  },
+  {
+    "id": 510,
+    "name": "레파르다스",
+    "types": [
+      "dark"
+    ],
+    "weaknesses": [
+      "fighting",
+      "bug",
+      "fairy"
+    ],
+    "evolution": {
+      "text": "쌔비냥 Lv.20",
+      "category": "LV"
+    },
+    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/510.png",
+    "shinyImage": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/shiny/510.png",
+    "showdownImage": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/showdown/510.gif",
+    "showdownShinyImage": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/showdown/shiny/510.gif"
+  },
+  {
+    "id": 517,
+    "name": "몽나",
+    "types": [
+      "psychic"
+    ],
+    "weaknesses": [
+      "bug",
+      "ghost",
+      "dark"
+    ],
+    "evolution": {
+      "text": "-",
+      "category": "NONE"
+    },
+    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/517.png",
+    "shinyImage": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/shiny/517.png",
+    "showdownImage": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/showdown/517.gif",
+    "showdownShinyImage": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/showdown/shiny/517.gif"
+  },
+  {
+    "id": 518,
+    "name": "몽얌나",
+    "types": [
+      "psychic"
+    ],
+    "weaknesses": [
+      "bug",
+      "ghost",
+      "dark"
+    ],
+    "evolution": {
+      "text": "몽나 달의돌 사용",
+      "category": "ITEM"
+    },
+    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/518.png",
+    "shinyImage": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/shiny/518.png",
+    "showdownImage": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/showdown/518.gif",
+    "showdownShinyImage": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/showdown/shiny/518.gif"
+  },
+  {
+    "id": 538,
+    "name": "던지미",
+    "types": [
+      "fighting"
+    ],
+    "weaknesses": [
+      "flying",
+      "psychic",
+      "fairy"
+    ],
+    "evolution": {
+      "text": "-",
+      "category": "NONE"
+    },
+    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/538.png",
+    "shinyImage": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/shiny/538.png",
+    "showdownImage": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/showdown/538.gif",
+    "showdownShinyImage": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/showdown/shiny/538.gif"
+  },
+  {
+    "id": 539,
+    "name": "타격귀",
+    "types": [
+      "fighting"
+    ],
+    "weaknesses": [
+      "flying",
+      "psychic",
+      "fairy"
+    ],
+    "evolution": {
+      "text": "-",
+      "category": "NONE"
+    },
+    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/539.png",
+    "shinyImage": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/shiny/539.png",
+    "showdownImage": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/showdown/539.gif",
+    "showdownShinyImage": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/showdown/shiny/539.gif"
+  },
+  {
+    "id": 562,
+    "name": "데스마스",
+    "types": [
+      "ghost"
+    ],
+    "weaknesses": [
+      "ghost",
+      "dark"
+    ],
+    "evolution": {
+      "text": "-",
+      "category": "NONE"
+    },
+    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/562.png",
+    "forms": [
+      {
+        "name": "가라르 데스마스",
+        "formType": "galar",
+        "types": [
+          "ground",
+          "ghost"
+        ],
+        "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/10179.png",
+        "shinyImage": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/shiny/10179.png",
+        "showdownImage": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/showdown/10179.gif",
+        "showdownShinyImage": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/showdown/shiny/10179.gif"
+      }
+    ],
+    "shinyImage": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/shiny/562.png",
+    "showdownImage": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/showdown/562.gif",
+    "showdownShinyImage": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/showdown/shiny/562.gif"
+  },
+  {
+    "id": 563,
+    "name": "데스니칸",
+    "types": [
+      "ghost"
+    ],
+    "weaknesses": [
+      "ghost",
+      "dark"
+    ],
+    "evolution": {
+      "text": "데스마스 Lv.34",
+      "category": "LV"
+    },
+    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/563.png",
+    "shinyImage": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/shiny/563.png",
+    "showdownImage": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/showdown/563.gif",
+    "showdownShinyImage": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/showdown/shiny/563.gif"
+  },
+  {
+    "id": 867,
+    "name": "데스판",
+    "types": [
+      "ground",
+      "ghost"
+    ],
+    "weaknesses": [
+      "water",
+      "grass",
+      "ice",
+      "ghost",
+      "dark"
+    ],
+    "evolution": {
+      "text": "데스마스 특수 조건",
+      "category": "ETC"
+    },
+    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/867.png",
+    "shinyImage": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/shiny/867.png",
+    "showdownImage": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/showdown/867.gif",
+    "showdownShinyImage": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/showdown/shiny/867.gif"
+  },
+  {
+    "id": 767,
+    "name": "꼬시레",
+    "types": [
+      "bug",
+      "water"
+    ],
+    "weaknesses": [
+      "electric",
+      "flying",
+      "rock"
+    ],
+    "evolution": {
+      "text": "-",
+      "category": "NONE"
+    },
+    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/767.png",
+    "shinyImage": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/shiny/767.png",
+    "showdownImage": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/showdown/767.gif",
+    "showdownShinyImage": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/showdown/shiny/767.gif"
+  },
+  {
+    "id": 768,
+    "name": "갑주무사",
+    "types": [
+      "bug",
+      "water"
+    ],
+    "weaknesses": [
+      "electric",
+      "flying",
+      "rock"
+    ],
+    "evolution": {
+      "text": "꼬시레 Lv.30",
+      "category": "LV"
+    },
+    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/768.png",
+    "shinyImage": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/shiny/768.png",
+    "showdownImage": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/showdown/768.gif",
+    "showdownShinyImage": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/showdown/shiny/768.gif"
+  },
+  {
+    "id": 827,
+    "name": "훔처우",
+    "types": [
+      "dark"
+    ],
+    "weaknesses": [
+      "fighting",
+      "bug",
+      "fairy"
+    ],
+    "evolution": {
+      "text": "-",
+      "category": "NONE"
+    },
+    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/827.png",
+    "shinyImage": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/shiny/827.png",
+    "showdownImage": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/showdown/827.gif",
+    "showdownShinyImage": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/showdown/shiny/827.gif"
+  },
+  {
+    "id": 828,
+    "name": "폭슬라이",
+    "types": [
+      "dark"
+    ],
+    "weaknesses": [
+      "fighting",
+      "bug",
+      "fairy"
+    ],
+    "evolution": {
+      "text": "훔처우 Lv.18",
+      "category": "LV"
+    },
+    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/828.png",
+    "shinyImage": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/shiny/828.png",
+    "showdownImage": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/showdown/828.gif",
+    "showdownShinyImage": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/showdown/shiny/828.gif"
+  },
+  {
+    "id": 852,
+    "name": "때때무노",
+    "types": [
+      "fighting"
+    ],
+    "weaknesses": [
+      "flying",
+      "psychic",
+      "fairy"
+    ],
+    "evolution": {
+      "text": "-",
+      "category": "NONE"
+    },
+    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/852.png",
+    "shinyImage": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/shiny/852.png",
+    "showdownImage": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/showdown/852.gif",
+    "showdownShinyImage": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/showdown/shiny/852.gif"
+  },
+  {
+    "id": 853,
+    "name": "케오퍼스",
+    "types": [
+      "fighting"
+    ],
+    "weaknesses": [
+      "flying",
+      "psychic",
+      "fairy"
+    ],
+    "evolution": {
+      "text": "때때무노 특수 조건",
+      "category": "ETC"
+    },
+    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/853.png",
+    "shinyImage": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/shiny/853.png",
+    "showdownImage": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/showdown/853.gif",
+    "showdownShinyImage": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/showdown/shiny/853.gif"
+  },
+  {
+    "id": 778,
+    "name": "따라큐",
+    "types": [
+      "ghost",
+      "fairy"
+    ],
+    "weaknesses": [
+      "ghost",
+      "steel"
+    ],
+    "evolution": {
+      "text": "-",
+      "category": "NONE"
+    },
+    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/778.png",
+    "forms": [
+      {
+        "name": "따라큐 (폼 체인지)",
+        "formType": "totem-disguised",
+        "types": [
+          "ghost",
+          "fairy"
+        ],
+        "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/10144.png",
+        "shinyImage": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/shiny/10144.png",
+        "showdownImage": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/showdown/10144.gif",
+        "showdownShinyImage": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/showdown/shiny/10144.gif"
+      }
+    ],
+    "shinyImage": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/shiny/778.png",
+    "showdownImage": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/showdown/778.gif",
+    "showdownShinyImage": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/showdown/shiny/778.gif"
+  },
+  {
+    "id": 900,
+    "name": "사마자르",
+    "types": [
+      "bug",
+      "rock"
+    ],
+    "weaknesses": [
+      "water",
+      "rock",
+      "steel"
+    ],
+    "evolution": {
+      "text": "스라크 black-augurite 사용",
+      "category": "ITEM"
+    },
+    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/900.png",
+    "shinyImage": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/shiny/900.png",
+    "showdownImage": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/showdown/900.gif",
+    "showdownShinyImage": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/showdown/shiny/900.gif"
+  },
+  {
+    "id": 877,
+    "name": "모르페코",
+    "types": [
+      "electric",
+      "dark"
+    ],
+    "weaknesses": [
+      "fighting",
+      "ground",
+      "bug",
+      "fairy"
+    ],
+    "evolution": {
+      "text": "-",
+      "category": "NONE"
+    },
+    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/877.png",
+    "forms": [
+      {
+        "name": "모르페코 (폼 체인지)",
+        "formType": "hangry",
+        "types": [
+          "electric",
+          "dark"
+        ],
+        "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/10187.png",
+        "shinyImage": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/shiny/10187.png",
+        "showdownImage": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/showdown/10187.gif",
+        "showdownShinyImage": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/showdown/shiny/10187.gif"
+      }
+    ],
+    "shinyImage": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/shiny/877.png",
+    "showdownImage": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/showdown/877.gif",
+    "showdownShinyImage": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/showdown/shiny/877.gif"
+  },
+  {
+    "id": 622,
+    "name": "골비람",
+    "types": [
+      "ground",
+      "ghost"
+    ],
+    "weaknesses": [
+      "water",
+      "grass",
+      "ice",
+      "ghost",
+      "dark"
+    ],
+    "evolution": {
+      "text": "-",
+      "category": "NONE"
+    },
+    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/622.png",
+    "shinyImage": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/shiny/622.png",
+    "showdownImage": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/showdown/622.gif",
+    "showdownShinyImage": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/showdown/shiny/622.gif"
+  },
+  {
+    "id": 623,
+    "name": "골루그",
+    "types": [
+      "ground",
+      "ghost"
+    ],
+    "weaknesses": [
+      "water",
+      "grass",
+      "ice",
+      "ghost",
+      "dark"
+    ],
+    "evolution": {
+      "text": "골비람 Lv.43",
+      "category": "LV"
+    },
+    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/623.png",
+    "shinyImage": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/shiny/623.png",
+    "showdownImage": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/showdown/623.gif",
+    "showdownShinyImage": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/showdown/shiny/623.gif"
+  },
+  {
+    "id": 821,
+    "name": "파라꼬",
+    "types": [
+      "flying"
+    ],
+    "weaknesses": [
+      "electric",
+      "ice",
+      "rock"
+    ],
+    "evolution": {
+      "text": "-",
+      "category": "NONE"
+    },
+    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/821.png",
+    "shinyImage": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/shiny/821.png",
+    "showdownImage": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/showdown/821.gif",
+    "showdownShinyImage": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/showdown/shiny/821.gif"
+  },
+  {
+    "id": 822,
+    "name": "파크로우",
+    "types": [
+      "flying"
+    ],
+    "weaknesses": [
+      "electric",
+      "ice",
+      "rock"
+    ],
+    "evolution": {
+      "text": "파라꼬 Lv.18",
+      "category": "LV"
+    },
+    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/822.png",
+    "shinyImage": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/shiny/822.png",
+    "showdownImage": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/showdown/822.gif",
+    "showdownShinyImage": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/showdown/shiny/822.gif"
+  },
+  {
+    "id": 823,
+    "name": "아머까오",
+    "types": [
+      "flying",
+      "steel"
+    ],
+    "weaknesses": [
+      "fire",
+      "electric"
+    ],
+    "evolution": {
+      "text": "파크로우 Lv.38",
+      "category": "LV"
+    },
+    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/823.png",
+    "forms": [
+      {
+        "name": "거다이맥스 아머까오",
+        "formType": "gmax",
+        "types": [
+          "flying",
+          "steel"
+        ],
+        "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/10212.png",
+        "shinyImage": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/shiny/10212.png",
+        "showdownImage": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/showdown/10212.gif",
+        "showdownShinyImage": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/showdown/shiny/10212.gif"
+      }
+    ],
+    "shinyImage": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/shiny/823.png",
+    "showdownImage": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/showdown/823.gif",
+    "showdownShinyImage": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/showdown/shiny/823.gif"
+  },
+  {
+    "id": 174,
+    "name": "푸푸린",
+    "types": [
+      "normal",
+      "fairy"
+    ],
+    "weaknesses": [
+      "poison",
+      "steel"
+    ],
+    "evolution": {
+      "text": "-",
+      "category": "NONE"
+    },
+    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/174.png",
+    "shinyImage": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/shiny/174.png",
+    "showdownImage": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/showdown/174.gif",
+    "showdownShinyImage": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/showdown/shiny/174.gif"
+  },
+  {
+    "id": 39,
+    "name": "푸린",
+    "types": [
+      "normal",
+      "fairy"
+    ],
+    "weaknesses": [
+      "poison",
+      "steel"
+    ],
+    "evolution": {
+      "text": "푸푸린 친밀도 높음",
+      "category": "ETC"
+    },
+    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/39.png",
+    "shinyImage": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/shiny/39.png",
+    "showdownImage": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/showdown/39.gif",
+    "showdownShinyImage": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/showdown/shiny/39.gif"
+  },
+  {
+    "id": 40,
+    "name": "푸크린",
+    "types": [
+      "normal",
+      "fairy"
+    ],
+    "weaknesses": [
+      "poison",
+      "steel"
+    ],
+    "evolution": {
+      "text": "푸린 달의돌 사용",
+      "category": "ITEM"
+    },
+    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/40.png",
+    "shinyImage": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/shiny/40.png",
+    "showdownImage": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/showdown/40.gif",
+    "showdownShinyImage": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/showdown/shiny/40.gif"
+  },
+  {
+    "id": 926,
+    "name": "쫀도기",
+    "types": [
+      "fairy"
+    ],
+    "weaknesses": [
+      "poison",
+      "steel"
+    ],
+    "evolution": {
+      "text": "-",
+      "category": "NONE"
+    },
+    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/926.png",
+    "shinyImage": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/shiny/926.png",
+    "showdownImage": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/showdown/926.gif",
+    "showdownShinyImage": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/showdown/shiny/926.gif"
+  },
+  {
+    "id": 927,
+    "name": "바우첼",
+    "types": [
+      "fairy"
+    ],
+    "weaknesses": [
+      "poison",
+      "steel"
+    ],
+    "evolution": {
+      "text": "쫀도기 Lv.26",
+      "category": "LV"
+    },
+    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/927.png",
+    "shinyImage": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/shiny/927.png",
+    "showdownImage": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/showdown/927.gif",
+    "showdownShinyImage": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/showdown/shiny/927.gif"
+  },
+  {
+    "id": 396,
+    "name": "찌르꼬",
+    "types": [
+      "normal",
+      "flying"
+    ],
+    "weaknesses": [
+      "electric",
+      "ice",
+      "rock"
+    ],
+    "evolution": {
+      "text": "-",
+      "category": "NONE"
+    },
+    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/396.png",
+    "shinyImage": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/shiny/396.png",
+    "showdownImage": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/showdown/396.gif",
+    "showdownShinyImage": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/showdown/shiny/396.gif"
+  },
+  {
+    "id": 397,
+    "name": "찌르버드",
+    "types": [
+      "normal",
+      "flying"
+    ],
+    "weaknesses": [
+      "electric",
+      "ice",
+      "rock"
+    ],
+    "evolution": {
+      "text": "찌르꼬 Lv.14",
+      "category": "LV"
+    },
+    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/397.png",
+    "shinyImage": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/shiny/397.png",
+    "showdownImage": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/showdown/397.gif",
+    "showdownShinyImage": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/showdown/shiny/397.gif"
+  },
+  {
+    "id": 398,
+    "name": "찌르호크",
+    "types": [
+      "normal",
+      "flying"
+    ],
+    "weaknesses": [
+      "electric",
+      "ice",
+      "rock"
+    ],
+    "evolution": {
+      "text": "찌르버드 Lv.34",
+      "category": "LV"
+    },
+    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/398.png",
+    "shinyImage": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/shiny/398.png",
+    "showdownImage": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/showdown/398.gif",
+    "showdownShinyImage": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/showdown/shiny/398.gif"
+  },
+  {
+    "id": 325,
+    "name": "피그점프",
+    "types": [
+      "psychic"
+    ],
+    "weaknesses": [
+      "bug",
+      "ghost",
+      "dark"
+    ],
+    "evolution": {
+      "text": "-",
+      "category": "NONE"
+    },
+    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/325.png",
+    "shinyImage": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/shiny/325.png",
+    "showdownImage": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/showdown/325.gif",
+    "showdownShinyImage": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/showdown/shiny/325.gif"
+  },
+  {
+    "id": 326,
+    "name": "피그킹",
+    "types": [
+      "psychic"
+    ],
+    "weaknesses": [
+      "bug",
+      "ghost",
+      "dark"
+    ],
+    "evolution": {
+      "text": "피그점프 Lv.32",
+      "category": "LV"
+    },
+    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/326.png",
+    "shinyImage": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/shiny/326.png",
+    "showdownImage": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/showdown/326.gif",
+    "showdownShinyImage": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/showdown/shiny/326.gif"
+  },
+  {
+    "id": 931,
+    "name": "시비꼬",
+    "types": [
+      "normal",
+      "flying"
+    ],
+    "weaknesses": [
+      "electric",
+      "ice",
+      "rock"
+    ],
+    "evolution": {
+      "text": "-",
+      "category": "NONE"
+    },
+    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/931.png",
+    "forms": [
+      {
+        "name": "시비꼬 (폼 체인지)",
+        "formType": "blue-plumage",
+        "types": [
+          "normal",
+          "flying"
+        ],
+        "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/10260.png",
+        "shinyImage": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/shiny/10260.png",
+        "showdownImage": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/showdown/10260.gif",
+        "showdownShinyImage": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/showdown/shiny/10260.gif"
+      },
+      {
+        "name": "시비꼬 (폼 체인지)",
+        "formType": "yellow-plumage",
+        "types": [
+          "normal",
+          "flying"
+        ],
+        "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/10261.png",
+        "shinyImage": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/shiny/10261.png",
+        "showdownImage": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/showdown/10261.gif",
+        "showdownShinyImage": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/showdown/shiny/10261.gif"
+      },
+      {
+        "name": "화이트 시비꼬",
+        "formType": "white-plumage",
+        "types": [
+          "normal",
+          "flying"
+        ],
+        "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/10262.png",
+        "shinyImage": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/shiny/10262.png",
+        "showdownImage": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/showdown/10262.gif",
+        "showdownShinyImage": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/showdown/shiny/10262.gif"
+      }
+    ],
+    "shinyImage": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/shiny/931.png",
+    "showdownImage": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/showdown/931.gif",
+    "showdownShinyImage": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/showdown/shiny/931.gif"
+  },
+  {
+    "id": 739,
+    "name": "오기지게",
+    "types": [
+      "fighting"
+    ],
+    "weaknesses": [
+      "flying",
+      "psychic",
+      "fairy"
+    ],
+    "evolution": {
+      "text": "-",
+      "category": "NONE"
+    },
+    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/739.png",
+    "shinyImage": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/shiny/739.png",
+    "showdownImage": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/showdown/739.gif",
+    "showdownShinyImage": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/showdown/shiny/739.gif"
+  },
+  {
+    "id": 740,
+    "name": "모단단게",
+    "types": [
+      "fighting",
+      "ice"
+    ],
+    "weaknesses": [
+      "fire",
+      "fighting",
+      "flying",
+      "psychic",
+      "steel",
+      "fairy"
+    ],
+    "evolution": {
+      "text": "오기지게 특수 조건",
+      "category": "ETC"
+    },
+    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/740.png",
+    "shinyImage": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/shiny/740.png",
+    "showdownImage": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/showdown/740.gif",
+    "showdownShinyImage": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/showdown/shiny/740.gif"
+  },
+  {
+    "id": 932,
+    "name": "베베솔트",
+    "types": [
+      "rock"
+    ],
+    "weaknesses": [
+      "water",
+      "grass",
+      "fighting",
+      "ground",
+      "steel"
+    ],
+    "evolution": {
+      "text": "-",
+      "category": "NONE"
+    },
+    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/932.png",
+    "shinyImage": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/shiny/932.png",
+    "showdownImage": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/showdown/932.gif",
+    "showdownShinyImage": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/showdown/shiny/932.gif"
+  },
+  {
+    "id": 933,
+    "name": "스태솔트",
+    "types": [
+      "rock"
+    ],
+    "weaknesses": [
+      "water",
+      "grass",
+      "fighting",
+      "ground",
+      "steel"
+    ],
+    "evolution": {
+      "text": "베베솔트 Lv.24",
+      "category": "LV"
+    },
+    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/933.png",
+    "shinyImage": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/shiny/933.png",
+    "showdownImage": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/showdown/933.gif",
+    "showdownShinyImage": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/showdown/shiny/933.gif"
+  },
+  {
+    "id": 934,
+    "name": "콜로솔트",
+    "types": [
+      "rock"
+    ],
+    "weaknesses": [
+      "water",
+      "grass",
+      "fighting",
+      "ground",
+      "steel"
+    ],
+    "evolution": {
+      "text": "스태솔트 Lv.38",
+      "category": "LV"
+    },
+    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/934.png",
+    "shinyImage": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/shiny/934.png",
+    "showdownImage": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/showdown/934.gif",
+    "showdownShinyImage": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/showdown/shiny/934.gif"
+  },
+  {
+    "id": 316,
+    "name": "꼴깍몬",
+    "types": [
+      "poison"
+    ],
+    "weaknesses": [
+      "ground",
+      "psychic"
+    ],
+    "evolution": {
+      "text": "-",
+      "category": "NONE"
+    },
+    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/316.png",
+    "shinyImage": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/shiny/316.png",
+    "showdownImage": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/showdown/316.gif",
+    "showdownShinyImage": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/showdown/shiny/316.gif"
+  },
+  {
+    "id": 317,
+    "name": "꿀꺽몬",
+    "types": [
+      "poison"
+    ],
+    "weaknesses": [
+      "ground",
+      "psychic"
+    ],
+    "evolution": {
+      "text": "꼴깍몬 Lv.26",
+      "category": "LV"
+    },
+    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/317.png",
+    "shinyImage": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/shiny/317.png",
+    "showdownImage": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/showdown/317.gif",
+    "showdownShinyImage": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/showdown/shiny/317.gif"
+  },
+  {
+    "id": 41,
+    "name": "주뱃",
+    "types": [
+      "poison",
+      "flying"
+    ],
+    "weaknesses": [
+      "electric",
+      "ice",
+      "psychic",
+      "rock"
+    ],
+    "evolution": {
+      "text": "-",
+      "category": "NONE"
+    },
+    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/41.png",
+    "shinyImage": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/shiny/41.png",
+    "showdownImage": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/showdown/41.gif",
+    "showdownShinyImage": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/showdown/shiny/41.gif"
+  },
+  {
+    "id": 42,
+    "name": "골뱃",
+    "types": [
+      "poison",
+      "flying"
+    ],
+    "weaknesses": [
+      "electric",
+      "ice",
+      "psychic",
+      "rock"
+    ],
+    "evolution": {
+      "text": "주뱃 Lv.22",
+      "category": "LV"
+    },
+    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/42.png",
+    "shinyImage": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/shiny/42.png",
+    "showdownImage": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/showdown/42.gif",
+    "showdownShinyImage": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/showdown/shiny/42.gif"
+  },
+  {
+    "id": 169,
+    "name": "크로뱃",
+    "types": [
+      "poison",
+      "flying"
+    ],
+    "weaknesses": [
+      "electric",
+      "ice",
+      "psychic",
+      "rock"
+    ],
+    "evolution": {
+      "text": "골뱃 친밀도 높음",
+      "category": "ETC"
+    },
+    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/169.png",
+    "shinyImage": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/shiny/169.png",
+    "showdownImage": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/showdown/169.gif",
+    "showdownShinyImage": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/showdown/shiny/169.gif"
+  },
+  {
+    "id": 935,
+    "name": "카르본",
+    "types": [
+      "fire"
+    ],
+    "weaknesses": [
+      "water",
+      "ground",
+      "rock"
+    ],
+    "evolution": {
+      "text": "-",
+      "category": "NONE"
+    },
+    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/935.png",
+    "shinyImage": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/shiny/935.png",
+    "showdownImage": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/showdown/935.gif",
+    "showdownShinyImage": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/showdown/shiny/935.gif"
+  },
+  {
+    "id": 936,
+    "name": "카디나르마",
+    "types": [
+      "fire",
+      "psychic"
+    ],
+    "weaknesses": [
+      "water",
+      "ground",
+      "rock",
+      "ghost",
+      "dark"
+    ],
+    "evolution": {
+      "text": "카르본 auspicious-armor 사용",
+      "category": "ITEM"
+    },
+    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/936.png",
+    "shinyImage": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/shiny/936.png",
+    "showdownImage": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/showdown/936.gif",
+    "showdownShinyImage": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/showdown/shiny/936.gif"
+  },
+  {
+    "id": 937,
+    "name": "파라블레이즈",
+    "types": [
+      "fire",
+      "ghost"
+    ],
+    "weaknesses": [
+      "water",
+      "ground",
+      "rock",
+      "ghost",
+      "dark"
+    ],
+    "evolution": {
+      "text": "카르본 malicious-armor 사용",
+      "category": "ITEM"
+    },
+    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/937.png",
+    "shinyImage": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/shiny/937.png",
+    "showdownImage": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/showdown/937.gif",
+    "showdownShinyImage": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/showdown/shiny/937.gif"
+  },
+  {
+    "id": 942,
+    "name": "오라티프",
+    "types": [
+      "dark"
+    ],
+    "weaknesses": [
+      "fighting",
+      "bug",
+      "fairy"
+    ],
+    "evolution": {
+      "text": "-",
+      "category": "NONE"
+    },
+    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/942.png",
+    "shinyImage": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/shiny/942.png",
+    "showdownImage": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/showdown/942.gif",
+    "showdownShinyImage": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/showdown/shiny/942.gif"
+  },
+  {
+    "id": 943,
+    "name": "마피티프",
+    "types": [
+      "dark"
+    ],
+    "weaknesses": [
+      "fighting",
+      "bug",
+      "fairy"
+    ],
+    "evolution": {
+      "text": "오라티프 Lv.30",
+      "category": "LV"
+    },
+    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/943.png",
+    "shinyImage": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/shiny/943.png",
+    "showdownImage": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/showdown/943.gif",
+    "showdownShinyImage": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/showdown/shiny/943.gif"
+  },
+  {
+    "id": 848,
+    "name": "일레즌",
+    "types": [
+      "electric",
+      "poison"
+    ],
+    "weaknesses": [
+      "ground",
+      "psychic"
+    ],
+    "evolution": {
+      "text": "-",
+      "category": "NONE"
+    },
+    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/848.png",
+    "shinyImage": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/shiny/848.png",
+    "showdownImage": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/showdown/848.gif",
+    "showdownShinyImage": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/showdown/shiny/848.gif"
+  },
+  {
+    "id": 849,
+    "name": "스트린더",
+    "types": [
+      "electric",
+      "poison"
+    ],
+    "weaknesses": [
+      "ground",
+      "psychic"
+    ],
+    "evolution": {
+      "text": "-",
+      "category": "NONE"
+    },
+    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/849.png",
+    "forms": [
+      {
+        "name": "스트린더 (폼 체인지)",
+        "formType": "low-key",
+        "types": [
+          "electric",
+          "poison"
+        ],
+        "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/10184.png",
+        "shinyImage": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/shiny/10184.png",
+        "showdownImage": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/showdown/10184.gif",
+        "showdownShinyImage": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/showdown/shiny/10184.gif"
+      },
+      {
+        "name": "거다이맥스 스트린더",
+        "formType": "amped-gmax",
+        "types": [
+          "electric",
+          "poison"
+        ],
+        "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/10219.png",
+        "shinyImage": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/shiny/10219.png",
+        "showdownImage": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/showdown/10219.gif",
+        "showdownShinyImage": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/showdown/shiny/10219.gif"
+      },
+      {
+        "name": "거다이맥스 스트린더",
+        "formType": "low-key-gmax",
+        "types": [
+          "electric",
+          "poison"
+        ],
+        "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/10228.png",
+        "shinyImage": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/shiny/10228.png",
+        "showdownImage": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/showdown/10228.gif",
+        "showdownShinyImage": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/showdown/shiny/10228.gif"
+      }
+    ],
+    "shinyImage": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/shiny/849.png",
+    "showdownImage": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/showdown/849.gif",
+    "showdownShinyImage": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/showdown/shiny/849.gif"
+  },
+  {
+    "id": 944,
+    "name": "땃쭈르",
+    "types": [
+      "poison",
+      "normal"
+    ],
+    "weaknesses": [
+      "ground",
+      "psychic"
+    ],
+    "evolution": {
+      "text": "-",
+      "category": "NONE"
+    },
+    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/944.png",
+    "shinyImage": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/shiny/944.png",
+    "showdownImage": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/showdown/944.gif",
+    "showdownShinyImage": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/showdown/shiny/944.gif"
+  },
+  {
+    "id": 945,
+    "name": "태깅구르",
+    "types": [
+      "poison",
+      "normal"
+    ],
+    "weaknesses": [
+      "ground",
+      "psychic"
+    ],
+    "evolution": {
+      "text": "땃쭈르 Lv.28",
+      "category": "LV"
+    },
+    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/945.png",
+    "shinyImage": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/shiny/945.png",
+    "showdownImage": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/showdown/945.gif",
+    "showdownShinyImage": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/showdown/shiny/945.gif"
+  },
+  {
+    "id": 335,
+    "name": "쟝고",
+    "types": [
+      "normal"
+    ],
+    "weaknesses": [
+      "fighting"
+    ],
+    "evolution": {
+      "text": "-",
+      "category": "NONE"
+    },
+    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/335.png",
+    "shinyImage": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/shiny/335.png",
+    "showdownImage": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/showdown/335.gif",
+    "showdownShinyImage": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/showdown/shiny/335.gif"
+  },
+  {
+    "id": 336,
+    "name": "세비퍼",
+    "types": [
+      "poison"
+    ],
+    "weaknesses": [
+      "ground",
+      "psychic"
+    ],
+    "evolution": {
+      "text": "-",
+      "category": "NONE"
+    },
+    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/336.png",
+    "shinyImage": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/shiny/336.png",
+    "showdownImage": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/showdown/336.gif",
+    "showdownShinyImage": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/showdown/shiny/336.gif"
+  },
+  {
+    "id": 439,
+    "name": "흉내내",
+    "types": [
+      "psychic",
+      "fairy"
+    ],
+    "weaknesses": [
+      "poison",
+      "ghost",
+      "steel"
+    ],
+    "evolution": {
+      "text": "-",
+      "category": "NONE"
+    },
+    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/439.png",
+    "shinyImage": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/shiny/439.png",
+    "showdownImage": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/showdown/439.gif",
+    "showdownShinyImage": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/showdown/shiny/439.gif"
+  },
+  {
+    "id": 122,
+    "name": "마임맨",
+    "types": [
+      "psychic",
+      "fairy"
+    ],
+    "weaknesses": [
+      "poison",
+      "ghost",
+      "steel"
+    ],
+    "evolution": {
+      "text": "흉내내 특수 조건",
+      "category": "ETC"
+    },
+    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/122.png",
+    "forms": [
+      {
+        "name": "가라르 마임맨",
+        "formType": "galar",
+        "types": [
+          "ice",
+          "psychic"
+        ],
+        "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/10168.png",
+        "shinyImage": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/shiny/10168.png",
+        "showdownImage": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/showdown/10168.gif",
+        "showdownShinyImage": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/showdown/shiny/10168.gif"
+      }
+    ],
+    "shinyImage": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/shiny/122.png",
+    "showdownImage": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/showdown/122.gif",
+    "showdownShinyImage": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/showdown/shiny/122.gif"
+  },
+  {
+    "id": 866,
+    "name": "마임꽁꽁",
+    "types": [
+      "ice",
+      "psychic"
+    ],
+    "weaknesses": [
+      "fire",
+      "bug",
+      "rock",
+      "ghost",
+      "dark",
+      "steel"
+    ],
+    "evolution": {
+      "text": "마임맨 Lv.42",
+      "category": "LV"
+    },
+    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/866.png",
+    "shinyImage": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/shiny/866.png",
+    "showdownImage": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/showdown/866.gif",
+    "showdownShinyImage": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/showdown/shiny/866.gif"
+  },
+  {
+    "id": 590,
+    "name": "깜놀버슬",
+    "types": [
+      "grass",
+      "poison"
+    ],
+    "weaknesses": [
+      "fire",
+      "ice",
+      "flying",
+      "psychic"
+    ],
+    "evolution": {
+      "text": "-",
+      "category": "NONE"
+    },
+    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/590.png",
+    "shinyImage": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/shiny/590.png",
+    "showdownImage": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/showdown/590.gif",
+    "showdownShinyImage": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/showdown/shiny/590.gif"
+  },
+  {
+    "id": 591,
+    "name": "뽀록나",
+    "types": [
+      "grass",
+      "poison"
+    ],
+    "weaknesses": [
+      "fire",
+      "ice",
+      "flying",
+      "psychic"
+    ],
+    "evolution": {
+      "text": "깜놀버슬 Lv.39",
+      "category": "LV"
+    },
+    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/591.png",
+    "shinyImage": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/shiny/591.png",
+    "showdownImage": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/showdown/591.gif",
+    "showdownShinyImage": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/showdown/shiny/591.gif"
+  },
+  {
+    "id": 485,
+    "name": "히드런",
+    "types": [
+      "fire",
+      "steel"
+    ],
+    "weaknesses": [
+      "water",
+      "fighting",
+      "ground"
+    ],
+    "evolution": {
+      "text": "-",
+      "category": "NONE"
+    },
+    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/485.png",
+    "shinyImage": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/shiny/485.png",
+    "showdownImage": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/showdown/485.gif",
+    "showdownShinyImage": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/showdown/shiny/485.gif"
+  },
+  {
+    "id": 721,
+    "name": "볼케니온",
+    "types": [
+      "fire",
+      "water"
+    ],
+    "weaknesses": [
+      "electric",
+      "ground",
+      "rock"
+    ],
+    "evolution": {
+      "text": "-",
+      "category": "NONE"
+    },
+    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/721.png",
+    "shinyImage": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/shiny/721.png",
+    "showdownImage": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/showdown/721.gif",
+    "showdownShinyImage": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/showdown/shiny/721.gif"
+  },
+  {
+    "id": 638,
+    "name": "코바르온",
+    "types": [
+      "steel",
+      "fighting"
+    ],
+    "weaknesses": [
+      "fire",
+      "fighting",
+      "ground"
+    ],
+    "evolution": {
+      "text": "-",
+      "category": "NONE"
+    },
+    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/638.png",
+    "shinyImage": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/shiny/638.png",
+    "showdownImage": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/showdown/638.gif",
+    "showdownShinyImage": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/showdown/shiny/638.gif"
+  },
+  {
+    "id": 639,
+    "name": "테라키온",
+    "types": [
+      "rock",
+      "fighting"
+    ],
+    "weaknesses": [
+      "water",
+      "grass",
+      "fighting",
+      "ground",
+      "psychic",
+      "steel",
+      "fairy"
+    ],
+    "evolution": {
+      "text": "-",
+      "category": "NONE"
+    },
+    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/639.png",
+    "shinyImage": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/shiny/639.png",
+    "showdownImage": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/showdown/639.gif",
+    "showdownShinyImage": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/showdown/shiny/639.gif"
+  },
+  {
+    "id": 640,
+    "name": "비리디온",
+    "types": [
+      "grass",
+      "fighting"
+    ],
+    "weaknesses": [
+      "fire",
+      "ice",
+      "poison",
+      "flying",
+      "psychic",
+      "fairy"
+    ],
+    "evolution": {
+      "text": "-",
+      "category": "NONE"
+    },
+    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/640.png",
+    "shinyImage": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/shiny/640.png",
+    "showdownImage": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/showdown/640.gif",
+    "showdownShinyImage": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/showdown/shiny/640.gif"
+  },
+  {
+    "id": 647,
+    "name": "케르디오",
+    "types": [
+      "water",
+      "fighting"
+    ],
+    "weaknesses": [
+      "electric",
+      "grass",
+      "flying",
+      "psychic",
+      "fairy"
+    ],
+    "evolution": {
+      "text": "-",
+      "category": "NONE"
+    },
+    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/647.png",
+    "forms": [
+      {
+        "name": "케르디오 (폼 체인지)",
+        "formType": "resolute",
+        "types": [
+          "water",
+          "fighting"
+        ],
+        "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/10024.png",
+        "shinyImage": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/shiny/10024.png",
+        "showdownImage": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/showdown/10024.gif",
+        "showdownShinyImage": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/showdown/shiny/10024.gif"
+      }
+    ],
+    "shinyImage": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/shiny/647.png",
+    "showdownImage": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/showdown/647.gif",
+    "showdownShinyImage": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/showdown/shiny/647.gif"
+  },
+  {
+    "id": 648,
+    "name": "메로엣타",
+    "types": [
+      "normal",
+      "psychic"
+    ],
+    "weaknesses": [
+      "bug",
+      "dark"
+    ],
+    "evolution": {
+      "text": "-",
+      "category": "NONE"
+    },
+    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/648.png",
+    "forms": [
+      {
+        "name": "메로엣타 (폼 체인지)",
+        "formType": "pirouette",
+        "types": [
+          "normal",
+          "fighting"
+        ],
+        "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/10018.png",
+        "shinyImage": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/shiny/10018.png",
+        "showdownImage": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/showdown/10018.gif",
+        "showdownShinyImage": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/showdown/shiny/10018.gif"
+      }
+    ],
+    "shinyImage": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/shiny/648.png",
+    "showdownImage": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/showdown/648.gif",
+    "showdownShinyImage": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/showdown/shiny/648.gif"
+  },
+  {
+    "id": 649,
+    "name": "게노세크트",
+    "types": [
+      "bug",
+      "steel"
+    ],
+    "weaknesses": [
+      "fire"
+    ],
+    "evolution": {
+      "text": "-",
+      "category": "NONE"
+    },
+    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/649.png",
+    "shinyImage": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/shiny/649.png",
+    "showdownImage": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/showdown/649.gif",
+    "showdownShinyImage": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/showdown/shiny/649.gif"
+  },
+  {
+    "id": 720,
+    "name": "후파",
+    "types": [
+      "psychic",
+      "ghost"
+    ],
+    "weaknesses": [
+      "ghost",
+      "dark"
+    ],
+    "evolution": {
+      "text": "-",
+      "category": "NONE"
+    },
+    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/720.png",
+    "forms": [
+      {
+        "name": "후파 (폼 체인지)",
+        "formType": "unbound",
+        "types": [
+          "psychic",
+          "dark"
+        ],
+        "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/10086.png",
+        "shinyImage": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/shiny/10086.png",
+        "showdownImage": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/showdown/10086.gif",
+        "showdownShinyImage": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/showdown/shiny/10086.gif"
+      }
+    ],
+    "shinyImage": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/shiny/720.png",
+    "showdownImage": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/showdown/720.gif",
+    "showdownShinyImage": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/showdown/shiny/720.gif"
+  },
+  {
+    "id": 802,
+    "name": "마샤도",
+    "types": [
+      "fighting",
+      "ghost"
+    ],
+    "weaknesses": [
+      "flying",
+      "psychic",
+      "ghost",
+      "fairy"
+    ],
+    "evolution": {
+      "text": "-",
+      "category": "NONE"
+    },
+    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/802.png",
+    "shinyImage": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/shiny/802.png",
+    "showdownImage": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/showdown/802.gif",
+    "showdownShinyImage": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/showdown/shiny/802.gif"
+  },
+  {
+    "id": 808,
+    "name": "멜탄",
+    "types": [
+      "steel"
+    ],
+    "weaknesses": [
+      "fire",
+      "fighting",
+      "ground"
+    ],
+    "evolution": {
+      "text": "-",
+      "category": "NONE"
+    },
+    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/808.png",
+    "shinyImage": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/shiny/808.png",
+    "showdownImage": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/showdown/808.gif",
+    "showdownShinyImage": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/showdown/shiny/808.gif"
+  },
+  {
+    "id": 809,
+    "name": "멜메탈",
+    "types": [
+      "steel"
+    ],
+    "weaknesses": [
+      "fire",
+      "fighting",
+      "ground"
+    ],
+    "evolution": {
+      "text": "-",
+      "category": "NONE"
+    },
+    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/809.png",
+    "forms": [
+      {
+        "name": "거다이맥스 멜메탈",
+        "formType": "gmax",
+        "types": [
+          "steel"
+        ],
+        "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/10208.png",
+        "shinyImage": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/shiny/10208.png",
+        "showdownImage": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/showdown/10208.gif",
+        "showdownShinyImage": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/showdown/shiny/10208.gif"
+      }
+    ],
+    "shinyImage": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/shiny/809.png",
+    "showdownImage": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/showdown/809.gif",
+    "showdownShinyImage": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/showdown/shiny/809.gif"
+  },
+  {
+    "id": 491,
+    "name": "다크라이",
+    "types": [
+      "dark"
+    ],
+    "weaknesses": [
+      "fighting",
+      "bug",
+      "fairy"
+    ],
+    "evolution": {
+      "text": "-",
+      "category": "NONE"
+    },
+    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/491.png",
+    "shinyImage": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/shiny/491.png",
+    "showdownImage": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/showdown/491.gif",
+    "showdownShinyImage": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/showdown/shiny/491.gif"
+  },
+  {
+    "id": 380,
+    "name": "라티아스",
+    "types": [
+      "dragon",
+      "psychic"
+    ],
+    "weaknesses": [
+      "ice",
+      "bug",
+      "ghost",
+      "dragon",
+      "dark",
+      "fairy"
+    ],
+    "evolution": {
+      "text": "-",
+      "category": "NONE"
+    },
+    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/380.png",
+    "forms": [
+      {
+        "name": "메가라티아스",
+        "formType": "mega",
+        "types": [
+          "dragon",
+          "psychic"
+        ],
+        "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/10062.png",
+        "shinyImage": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/shiny/10062.png",
+        "showdownImage": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/showdown/10062.gif",
+        "showdownShinyImage": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/showdown/shiny/10062.gif"
+      }
+    ],
+    "shinyImage": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/shiny/380.png",
+    "showdownImage": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/showdown/380.gif",
+    "showdownShinyImage": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/showdown/shiny/380.gif"
+  },
+  {
+    "id": 381,
+    "name": "라티오스",
+    "types": [
+      "dragon",
+      "psychic"
+    ],
+    "weaknesses": [
+      "ice",
+      "bug",
+      "ghost",
+      "dragon",
+      "dark",
+      "fairy"
+    ],
+    "evolution": {
+      "text": "-",
+      "category": "NONE"
+    },
+    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/381.png",
+    "forms": [
+      {
+        "name": "메가라티오스",
+        "formType": "mega",
+        "types": [
+          "dragon",
+          "psychic"
+        ],
+        "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/10063.png",
+        "shinyImage": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/shiny/10063.png",
+        "showdownImage": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/showdown/10063.gif",
+        "showdownShinyImage": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/showdown/shiny/10063.gif"
+      }
+    ],
+    "shinyImage": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/shiny/381.png",
+    "showdownImage": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/showdown/381.gif",
+    "showdownShinyImage": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/showdown/shiny/381.gif"
+  },
+  {
+    "id": 382,
+    "name": "가이오가",
+    "types": [
+      "water"
+    ],
+    "weaknesses": [
+      "electric",
+      "grass"
+    ],
+    "evolution": {
+      "text": "-",
+      "category": "NONE"
+    },
+    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/382.png",
+    "forms": [
+      {
+        "name": "가이오가 (폼 체인지)",
+        "formType": "primal",
+        "types": [
+          "water"
+        ],
+        "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/10077.png",
+        "shinyImage": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/shiny/10077.png",
+        "showdownImage": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/showdown/10077.gif",
+        "showdownShinyImage": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/showdown/shiny/10077.gif"
+      }
+    ],
+    "shinyImage": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/shiny/382.png",
+    "showdownImage": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/showdown/382.gif",
+    "showdownShinyImage": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/showdown/shiny/382.gif"
+  },
+  {
+    "id": 383,
+    "name": "그란돈",
+    "types": [
+      "ground"
+    ],
+    "weaknesses": [
+      "water",
+      "grass",
+      "ice"
+    ],
+    "evolution": {
+      "text": "-",
+      "category": "NONE"
+    },
+    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/383.png",
+    "forms": [
+      {
+        "name": "그란돈 (폼 체인지)",
+        "formType": "primal",
+        "types": [
+          "ground",
+          "fire"
+        ],
+        "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/10078.png",
+        "shinyImage": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/shiny/10078.png",
+        "showdownImage": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/showdown/10078.gif",
+        "showdownShinyImage": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/showdown/shiny/10078.gif"
+      }
+    ],
+    "shinyImage": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/shiny/383.png",
+    "showdownImage": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/showdown/383.gif",
+    "showdownShinyImage": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/showdown/shiny/383.gif"
+  },
+  {
+    "id": 384,
+    "name": "레쿠쟈",
+    "types": [
+      "dragon",
+      "flying"
+    ],
+    "weaknesses": [
+      "ice",
+      "rock",
+      "dragon",
+      "fairy"
+    ],
+    "evolution": {
+      "text": "-",
+      "category": "NONE"
+    },
+    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/384.png",
+    "forms": [
+      {
+        "name": "메가레쿠쟈",
+        "formType": "mega",
+        "types": [
+          "dragon",
+          "flying"
+        ],
+        "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/10079.png",
+        "shinyImage": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/shiny/10079.png",
+        "showdownImage": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/showdown/10079.gif",
+        "showdownShinyImage": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/showdown/shiny/10079.gif"
+      }
+    ],
+    "shinyImage": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/shiny/384.png",
+    "showdownImage": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/showdown/384.gif",
+    "showdownShinyImage": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/showdown/shiny/384.gif"
+  },
+  {
+    "id": 801,
+    "name": "마기아나",
+    "types": [
+      "steel",
+      "fairy"
+    ],
+    "weaknesses": [
+      "fire",
+      "ground"
+    ],
+    "evolution": {
+      "text": "-",
+      "category": "NONE"
+    },
+    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/801.png",
+    "forms": [
+      {
+        "name": "마기아나 (오리진폼)",
+        "formType": "original",
+        "types": [
+          "steel",
+          "fairy"
+        ],
+        "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/10147.png",
+        "shinyImage": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/shiny/10147.png",
+        "showdownImage": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/showdown/10147.gif",
+        "showdownShinyImage": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/showdown/shiny/10147.gif"
+      }
+    ],
+    "shinyImage": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/shiny/801.png",
+    "showdownImage": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/showdown/801.gif",
+    "showdownShinyImage": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/showdown/shiny/801.gif"
+  },
+  {
+    "id": 807,
+    "name": "제라오라",
+    "types": [
+      "electric"
+    ],
+    "weaknesses": [
+      "ground"
+    ],
+    "evolution": {
+      "text": "-",
+      "category": "NONE"
+    },
+    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/807.png",
+    "shinyImage": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/shiny/807.png",
+    "showdownImage": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/showdown/807.gif",
+    "showdownShinyImage": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/showdown/shiny/807.gif"
+  }
+]
